@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Digital Time Converter</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Digital Time Converter</h1>
+
+<button id="themeBtn">🌙 Dark Mode</button>
+
+</header>
+
+
+<div class="mascot">⏰</div>
+
+
+<section class="clockSection">
+
+<h2>Current Time</h2>
+
+<div id="clock"></div>
+
+<div id="date"></div>
+
+</section>
+
+
+<section class="worldClock">
+
+<h2>World Clock</h2>
+
+<p>India : <span id="india"></span></p>
+
+<p>London : <span id="london"></span></p>
+
+<p>New York : <span id="newyork"></span></p>
+
+</section>
+
+
+<main class="container">
+
+<section class="card">
+
+<h2>Time Format Converter</h2>
+
+<form id="convertForm">
+
+<select id="type">
+
+<option value="24to12">24 Hour → 12 Hour</option>
+<option value="12to24">12 Hour → 24 Hour</option>
+
+</select>
+
+<input type="number" id="hour" placeholder="Hour" required>
+
+<input type="number" id="minute" placeholder="Minute" required>
+
+<select id="ampm">
+
+<option value="AM">AM</option>
+<option value="PM">PM</option>
+
+</select>
+
+<button type="submit">Convert</button>
+
+<button type="button" id="swapBtn">↔ Swap</button>
+
+</form>
+
+<div id="result"></div>
+
+</section>
+
+
+<section class="card">
+
+<h2>Conversion History</h2>
+
+<ul id="historyList"></ul>
+
+<button id="clearHistory">Clear History</button>
+
+</section>
+
+
+<section class="card">
+
+<h2>Time Difference</h2>
+
+<form id="diffForm">
+
+<input type="time" id="startTime" required>
+
+<input type="time" id="endTime" required>
+
+<button type="submit">Calculate</button>
+
+</form>
+
+<p id="diffResult"></p>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>Interactive Digital Time Converter</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
